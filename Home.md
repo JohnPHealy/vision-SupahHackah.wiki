@@ -6,7 +6,7 @@ The initial concept for the game was a game where the player can be either blind
 
 The second concept was more straightforward. The player can either see their surroundings or their enemies at any given time. They have to run away from their pursuers without getting caught. I found this to be easier to make ends meet so I decided to go with this approach.
 
-​Key 1 and Key 2 are your Vision.
+​Key 1 and Key 2 are your Vision gameplay feature. It changes how you view the world around you. Key 1 represents your vision of the world and Key 2 represents your vision of your enemies.
 
 
 Issues:
